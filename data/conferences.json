@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-27T16:39:07.424831+00:00",
+  "fetched_at": "2026-11-28T15:30:27.999408+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -8989,7 +8989,7 @@
       "id": "pods27",
       "link": "https://2027.sigmod.org/",
       "timezone": "AoE",
-      "date": "June 13-19, 2027",
+      "date": "June 13-18, 2027",
       "place": "Huntington Beach, California, USA",
       "timeline": [
         {
@@ -9919,7 +9919,7 @@
       "id": "sigmod27",
       "link": "https://2027.sigmod.org/",
       "timezone": "AoE",
-      "date": "June 13-19, 2027",
+      "date": "June 13-18, 2027",
       "place": "Huntington Beach, CA, USA",
       "timeline": [
         {
