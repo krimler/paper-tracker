@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T02:26:35.479885+00:00",
+  "fetched_at": "2026-12-03T07:17:31.223450+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -16643,13 +16643,13 @@
       "year": 2027,
       "id": "miccai27",
       "link": "https://conferences.miccai.org/2027/en/",
-      "timezone": "UTC-8",
-      "date": "September 26 - October 1, 2027",
+      "timezone": "PT",
+      "date": "September 28-30, 2027",
       "place": "Auckland, New Zealand",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": "TBD",
+          "deadline": "2027-02-25 23:59:59",
+          "abstract_deadline": "2027-02-11 23:59:59",
           "comment": null
         }
       ],
