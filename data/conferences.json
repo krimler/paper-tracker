@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T07:17:31.223450+00:00",
+  "fetched_at": "2026-12-04T14:49:48.480464+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "tosc",
     "vissoft"
   ],
-  "row_count": 1134,
+  "row_count": 1135,
   "conferences": [
     {
       "title": "AAAI",
@@ -14690,6 +14690,31 @@
         {
           "deadline": "2026-04-08 23:59:59",
           "abstract_deadline": "2026-04-01 23:59:59",
+          "comment": null
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "SC",
+      "description": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+      "sub": "DS",
+      "area": "systems",
+      "ccfddl_category": "DS",
+      "ccf": "A",
+      "core": "A",
+      "thcpl": "A",
+      "dblp": "sc",
+      "year": 2027,
+      "id": "sc27",
+      "link": "https://sc27.supercomputing.org/",
+      "timezone": "AoE",
+      "date": "November 14-19, 2027",
+      "place": "Denver, Colorado, USA",
+      "timeline": [
+        {
+          "deadline": "2027-04-01 23:59:59",
+          "abstract_deadline": "2027-03-25 23:59:59",
           "comment": null
         }
       ],
