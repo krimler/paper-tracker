@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T15:38:47.727793+00:00",
+  "fetched_at": "2026-12-08T18:23:52.962784+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1126,
+  "row_count": 1127,
   "conferences": [
     {
       "title": "AAAI",
@@ -2189,7 +2189,7 @@
       "id": "eacl27",
       "link": "https://2027.eacl.org/",
       "timezone": "UTC-12",
-      "date": "March 9-14, 2027",
+      "date": "March 10-12, 2027",
       "place": "Athens, Greece",
       "timeline": [
         {
@@ -12348,9 +12348,14 @@
       "place": "Seattle, WA, USA",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-03-16 23:59:59",
           "abstract_deadline": null,
-          "comment": null
+          "comment": "Spring deadline; USENIX preliminary CFP"
+        },
+        {
+          "deadline": "2027-09-07 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Fall deadline; USENIX preliminary CFP"
         }
       ],
       "source": "ccfddl"
@@ -16869,7 +16874,7 @@
       "id": "mlsys27",
       "link": "https://mlsys.org/",
       "timezone": "UTC",
-      "date": "June 21-25, 2027",
+      "date": "June 22-24, 2027",
       "place": "Bellevue, Washington, USA",
       "timeline": [
         {
@@ -18490,6 +18495,31 @@
         {
           "deadline": "2026-02-23 23:59:59",
           "abstract_deadline": "2026-02-16 23:59:59",
+          "comment": null
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "IWQoS",
+      "description": "IEEE/ACM International Symposium on Quality of Service",
+      "sub": "NW",
+      "area": "networking",
+      "ccfddl_category": "NW",
+      "ccf": "B",
+      "core": "B",
+      "thcpl": "B",
+      "dblp": "iwqos",
+      "year": 2027,
+      "id": "iwqos27",
+      "link": "https://iwqos2027.ieee-iwqos.org/",
+      "timezone": "UTC-5",
+      "date": "June 7-9, 2027",
+      "place": "Atlanta, Georgia, United States",
+      "timeline": [
+        {
+          "deadline": "2027-02-01 00:00:00",
+          "abstract_deadline": "2027-01-25 00:00:00",
           "comment": null
         }
       ],
