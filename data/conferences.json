@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T22:09:44.989778+00:00",
+  "fetched_at": "2026-12-13T21:33:25.573871+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1127,
+  "row_count": 1128,
   "conferences": [
     {
       "title": "AAAI",
@@ -4679,6 +4679,31 @@
       "timeline": [
         {
           "deadline": "2026-02-25 23:59:59",
+          "abstract_deadline": null,
+          "comment": null
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "UAI",
+      "description": "Conference on Uncertainty in Artificial Intelligence",
+      "sub": "AI",
+      "area": "ai_ml",
+      "ccfddl_category": "AI",
+      "ccf": "B",
+      "core": "A",
+      "thcpl": "B",
+      "dblp": "uai",
+      "year": 2027,
+      "id": "uai27",
+      "link": "https://www.auai.org/uai2027/",
+      "timezone": "AoE",
+      "date": "August 17-19, 2027",
+      "place": "Toronto, Canada",
+      "timeline": [
+        {
+          "deadline": "TBD",
           "abstract_deadline": null,
           "comment": null
         }
