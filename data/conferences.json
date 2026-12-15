@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T21:33:25.573871+00:00",
+  "fetched_at": "2026-12-15T01:40:48.747787+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -4703,7 +4703,7 @@
       "place": "Toronto, Canada",
       "timeline": [
         {
-          "deadline": "TBD",
+          "deadline": "2027-02-26 23:59:59",
           "abstract_deadline": null,
           "comment": null
         }
@@ -8838,9 +8838,9 @@
       "place": "Eindhoven, The Netherlands",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": null,
-          "comment": null
+          "deadline": "2027-03-12 23:59:59",
+          "abstract_deadline": "2027-03-05 23:59:59",
+          "comment": "Research track"
         }
       ],
       "source": "ccfddl"
@@ -9223,8 +9223,8 @@
       "place": "Honolulu, O‘ahu, Hawaii, USA",
       "timeline": [
         {
-          "deadline": "TBD",
-          "abstract_deadline": null,
+          "deadline": "2027-04-08 23:59:59",
+          "abstract_deadline": "2027-04-01 23:59:59",
           "comment": null
         }
       ],
