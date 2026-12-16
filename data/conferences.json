@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T01:40:48.747787+00:00",
+  "fetched_at": "2026-12-16T02:18:51.305257+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1128,
+  "row_count": 1129,
   "conferences": [
     {
       "title": "AAAI",
@@ -22681,6 +22681,36 @@
       "source": "ccfddl"
     },
     {
+      "title": "ESORICS",
+      "description": "European Symposium on Research in Computer Security",
+      "sub": "SC",
+      "area": "security",
+      "ccfddl_category": "SC",
+      "ccf": "B",
+      "core": "A",
+      "thcpl": "B",
+      "dblp": "esorics",
+      "year": 2027,
+      "id": "esorics27",
+      "link": "https://www.esorics2027.org/",
+      "timezone": "AoE",
+      "date": "September 13-15, 2027",
+      "place": "Vienna, Austria",
+      "timeline": [
+        {
+          "deadline": "2027-01-08 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Winter"
+        },
+        {
+          "deadline": "2027-04-20 23:59:59",
+          "abstract_deadline": null,
+          "comment": "Spring"
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
       "title": "EUROCRYPT",
       "description": "European Cryptology Conference",
       "sub": "SC",
@@ -27193,7 +27223,7 @@
       "place": "Shenzhen, China",
       "timeline": [
         {
-          "deadline": "2026-10-02 23:59:59",
+          "deadline": "2026-10-03 23:59:59",
           "abstract_deadline": null,
           "comment": null
         }
