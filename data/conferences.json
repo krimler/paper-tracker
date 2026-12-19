@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T12:44:19.914620+00:00",
+  "fetched_at": "2026-12-19T12:04:43.551516+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1130,
+  "row_count": 1131,
   "conferences": [
     {
       "title": "AAAI",
@@ -9050,6 +9050,36 @@
         {
           "deadline": "2026-12-10 23:59:59",
           "abstract_deadline": "2026-12-03 23:59:59",
+          "comment": "Second Submission Cycle"
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "PODS",
+      "description": "ACM Symposium on Principles of Database Systems",
+      "sub": "DB",
+      "area": "databases",
+      "ccfddl_category": "DB",
+      "ccf": "B",
+      "core": "A*",
+      "thcpl": "A",
+      "dblp": "pods",
+      "year": 2028,
+      "id": "pods28",
+      "link": "https://2028.sigmod.org/calls/pods-research/",
+      "timezone": "AoE",
+      "date": "June 17-23, 2028",
+      "place": "Seoul, South Korea",
+      "timeline": [
+        {
+          "deadline": "2027-06-02 23:59:59",
+          "abstract_deadline": "2027-05-26 23:59:59",
+          "comment": "First Submission Cycle"
+        },
+        {
+          "deadline": "2027-12-08 23:59:59",
+          "abstract_deadline": "2027-12-01 23:59:59",
           "comment": "Second Submission Cycle"
         }
       ],
