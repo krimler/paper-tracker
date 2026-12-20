@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T12:04:43.551516+00:00",
+  "fetched_at": "2026-12-20T12:14:45.593550+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1131,
+  "row_count": 1132,
   "conferences": [
     {
       "title": "AAAI",
@@ -26141,6 +26141,31 @@
           "deadline": "2026-03-26 23:59:59",
           "abstract_deadline": null,
           "comment": "March 30 updates only"
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "ASE",
+      "description": "International Conference on Automated Software Engineering",
+      "sub": "SE",
+      "area": "software_engineering",
+      "ccfddl_category": "SE",
+      "ccf": "A",
+      "core": "A*",
+      "thcpl": "A",
+      "dblp": "kbse",
+      "year": 2027,
+      "id": "ase27",
+      "link": "https://conf.researchr.org/home/ase-2027",
+      "timezone": "AoE",
+      "date": "October 24-28, 2027",
+      "place": "El Paso, Texas, USA",
+      "timeline": [
+        {
+          "deadline": "2027-03-10 23:59:59",
+          "abstract_deadline": "2027-03-04 23:59:59",
+          "comment": "Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27."
         }
       ],
       "source": "ccfddl"
