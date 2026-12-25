@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T13:51:50.034409+00:00",
+  "fetched_at": "2026-12-25T13:45:16.206338+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1132,
+  "row_count": 1133,
   "conferences": [
     {
       "title": "AAAI",
@@ -277,7 +277,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2021,
@@ -302,7 +302,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2022,
@@ -327,7 +327,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2023,
@@ -352,7 +352,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2024,
@@ -382,7 +382,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2025,
@@ -412,7 +412,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2026,
@@ -442,7 +442,7 @@
       "area": "ai_ml",
       "ccfddl_category": "AI",
       "ccf": "B",
-      "core": "A*",
+      "core": "A",
       "thcpl": "B",
       "dblp": "ifaamas",
       "year": 2027,
@@ -7771,6 +7771,31 @@
       "source": "ccfddl"
     },
     {
+      "title": "CIKM",
+      "description": "ACM International Conference on Information and Knowledge Management",
+      "sub": "DB",
+      "area": "databases",
+      "ccfddl_category": "DB",
+      "ccf": "B",
+      "core": "A",
+      "thcpl": "B",
+      "dblp": "cikm",
+      "year": 2027,
+      "id": "cikm27",
+      "link": "https://cikm2027.org/",
+      "timezone": "AoE",
+      "date": "November 1-5, 2027",
+      "place": "International Convention Centre Sydney, Sydney, Australia",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": null
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
       "title": "EDBT",
       "description": "International Conference on Extending Database Technology",
       "sub": "DB",
@@ -12224,7 +12249,7 @@
       "id": "eurosys2027",
       "link": "https://2027.eurosys.org/",
       "timezone": "AoE",
-      "date": "April 19-23, 2027",
+      "date": "April 19-22, 2027",
       "place": "Rabat, Morocco",
       "timeline": [
         {
