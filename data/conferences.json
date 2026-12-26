@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T13:45:16.206338+00:00",
+  "fetched_at": "2026-12-26T13:00:54.603837+00:00",
   "sources": [
     "https://github.com/ccfddl/ccf-deadlines",
     "https://github.com/paperswithcode/ai-deadlines",
@@ -73,7 +73,7 @@
     "woot",
     "wpes"
   ],
-  "row_count": 1133,
+  "row_count": 1136,
   "conferences": [
     {
       "title": "AAAI",
@@ -1211,6 +1211,31 @@
       "source": "ccfddl"
     },
     {
+      "title": "BMVC",
+      "description": "British Machine Vision Conference",
+      "sub": "AI",
+      "area": "ai_ml",
+      "ccfddl_category": "AI",
+      "ccf": "C",
+      "core": "A",
+      "thcpl": "B",
+      "dblp": "bmvc",
+      "year": 2027,
+      "id": "bmvc27",
+      "link": "https://bmvc2027.bmva.org/",
+      "timezone": "UTC+0",
+      "date": "September 13-16, 2027",
+      "place": "Bath, UK",
+      "timeline": [
+        {
+          "deadline": "TBD",
+          "abstract_deadline": null,
+          "comment": null
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
       "title": "COLING",
       "description": "International Conference on Computational Linguistics",
       "sub": "AI",
@@ -1724,6 +1749,31 @@
       "timeline": [
         {
           "deadline": "2026-02-19 23:59:59",
+          "abstract_deadline": null,
+          "comment": null
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "CoNLL",
+      "description": "Conference on Computational Natural Language Learning",
+      "sub": "AI",
+      "area": "ai_ml",
+      "ccfddl_category": "AI",
+      "ccf": "C",
+      "core": "B",
+      "thcpl": "N",
+      "dblp": "conll",
+      "year": 2027,
+      "id": "conll27",
+      "link": "https://conll.org/",
+      "timezone": "UTC-12",
+      "date": "August 18-19, 2027",
+      "place": "Kyoto, Japan",
+      "timeline": [
+        {
+          "deadline": "2027-03-18 23:59:59",
           "abstract_deadline": null,
           "comment": null
         }
@@ -2461,6 +2511,31 @@
           "deadline": "2026-08-02 23:59:59",
           "abstract_deadline": null,
           "comment": "Commitment deadline for papers with ARR reviews and meta-reviews"
+        }
+      ],
+      "source": "ccfddl"
+    },
+    {
+      "title": "EMNLP",
+      "description": "The annual Conference on Empirical Methods in Natural Language Processing",
+      "sub": "AI",
+      "area": "ai_ml",
+      "ccfddl_category": "AI",
+      "ccf": "B",
+      "core": "A*",
+      "thcpl": "A",
+      "dblp": "emnlp",
+      "year": 2027,
+      "id": "emnlp27",
+      "link": "https://2027.emnlp.org/",
+      "timezone": "UTC-12",
+      "date": "November 2-7, 2027",
+      "place": "Barceló Maya Riviera, Mexico",
+      "timeline": [
+        {
+          "deadline": "2027-04-05 23:59:59",
+          "abstract_deadline": null,
+          "comment": "ARR Submission"
         }
       ],
       "source": "ccfddl"
@@ -5984,13 +6059,13 @@
       "id": "concur27",
       "link": "https://www.cs.vu.nl/~wanf/profactivities.html",
       "timezone": "AoE",
-      "date": "September 6-10, 2027",
+      "date": "September 7-10, 2027",
       "place": "Lucca, Italy",
       "timeline": [
         {
           "deadline": "TBD",
           "abstract_deadline": null,
-          "comment": "Part of CONQEST 2027"
+          "comment": "Part of CONFEST 2027"
         }
       ],
       "source": "ccfddl"
@@ -9791,6 +9866,11 @@
           "deadline": "2026-07-26 23:59:59",
           "abstract_deadline": "2026-07-19 23:59:59",
           "comment": "1st round of 2 total rounds"
+        },
+        {
+          "deadline": "2027-01-25 23:59:59",
+          "abstract_deadline": "2027-01-18 23:59:59",
+          "comment": "2nd round of 2 total rounds"
         }
       ],
       "source": "ccfddl"
